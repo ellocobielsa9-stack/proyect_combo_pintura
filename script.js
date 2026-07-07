@@ -1,4 +1,30 @@
 // =========================
+// TEMA CLARO / OSCURO
+// =========================
+const themeToggleBtn = document.getElementById("theme-toggle");
+const themeToggleIcon = document.getElementById("theme-toggle-icon");
+const htmlEl = document.documentElement;
+
+function aplicarIconoTema(tema) {
+    if (!themeToggleIcon) return;
+    themeToggleIcon.textContent = tema === "dark" ? "light_mode" : "dark_mode";
+    themeToggleBtn.setAttribute("aria-pressed", tema === "dark");
+}
+
+// El tema ya fue aplicado por el script inline en el <head>, solo sincronizamos el ícono
+aplicarIconoTema(htmlEl.getAttribute("data-theme") || "light");
+
+if (themeToggleBtn) {
+    themeToggleBtn.addEventListener("click", () => {
+        const temaActual = htmlEl.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        const nuevoTema = temaActual === "dark" ? "light" : "dark";
+        htmlEl.setAttribute("data-theme", nuevoTema);
+        localStorage.setItem("tema", nuevoTema);
+        aplicarIconoTema(nuevoTema);
+    });
+}
+
+// =========================
 // MENÚ HAMBURGUESA (MOBILE)
 // =========================
 const menuToggle = document.getElementById("menu-mobile-toggle");

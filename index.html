@@ -9,6 +9,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
     <link rel="icon" type="image/png" href="img/logo-original.png" />
     <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // Aplica el tema guardado antes de pintar la página, para evitar el parpadeo
+      (function () {
+        const temaGuardado = localStorage.getItem("tema");
+        const prefiereOscuro = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const tema = temaGuardado || (prefiereOscuro ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", tema);
+      })();
+    </script>
   </head>
   <body>
 
@@ -30,6 +39,9 @@
           </div>
           <button class="nav-cart-btn">
             <span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+          </button>
+          <button class="theme-toggle-btn" id="theme-toggle" aria-label="Cambiar tema claro/oscuro" aria-pressed="false">
+            <span class="material-symbols-outlined" id="theme-toggle-icon">dark_mode</span>
           </button>
           <button class="nav-hamburger" id="menu-mobile-toggle" aria-label="Abrir menú" aria-expanded="false">
             <span class="material-symbols-outlined">menu</span>

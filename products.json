@@ -1,0 +1,68 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "latex blanco dolce",
+            "precio": 76000,
+            "fecha": "02/07/26",
+            "imagen": "img/Latex-blanco-dolce.jpeg",
+            "descripcion": "calidad premium que le brindan un acabado de extraordinario poder cubritivo."
+        },
+        {
+            "id": 2,
+            "nombre": "Pincel",
+            "precio": 3200,
+            "fecha": "02/07/26",
+            "imagen": "https://lh3.googleusercontent.com/aida-public/AB6AXuC16flfY3OgwgYcXT0Pva2gmioNqptdyYpGkrbJMI_ESpa62Fq8Cg0Eoj34dsTARQEwZrcSb6sMn5-WrLyIA7R4AGlP0tNOkYZpIQ0VCiAfN4FicTPGi-7iXIRzfO5sY54YbLL1OEPcLB1aVtIXFTd_4PIu-wNq8FwO1zGnl_dShvHCVfZyS8hznQyM1XX310AyY83G_dbZ8n_S1LazeVhusc77GFV_L9zxFBOB9x1qXudu70IZ4ZSjGtxL5MSir6RhiQm-sa-lEwQ",
+            "descripcion": "cerdas sintéticas naturales, mango ergonómico y virola de acero inoxidable para mayor durabilidad"
+        },
+        {
+            "id": 3,
+            "nombre": "membrana con caucho",
+            "precio": 75000,
+            "fecha": "02/07/26",
+            "imagen": "img/Membrana-con-caucho.jpeg",
+            "descripcion": "Impermeabilizante de alto espesor,ecologico y de maxima durabilidad"
+        },
+        {
+            "id": 4,
+            "nombre": "Balde",
+            "precio": 8600,
+            "fecha": "02/07/26",
+            "imagen": "img/balde.png",
+            "descripcion": "herramienta indispensable de plástico resistente, diseñada para mezclar, transportar y aplicar pintura eficientemente"
+        },
+        {
+            "id": 5,
+            "nombre": "Latex blanco forza",
+            "precio": 35000,
+            "fecha": "02/07/26",
+            "imagen": "img/Latex-blaco-forza.jpeg",
+            "descripcion": "latex interior anti hongo para ambientes interiores, de facuil aplicacion y rapido secado"
+        },
+        {
+            "id": 6,
+            "nombre": "Fijador al agua",
+            "precio": 3200,
+            "fecha": "02/07/26",
+            "imagen": "img/fijador (1).png",
+            "descripcion": "Prepara tus paredes para un agarre máximo y parejo"
+        },
+        {
+            "id": 7,
+            "nombre": "Barniz venecia",
+            "precio": 8200,
+            "fecha": "02/07/26",
+            "imagen": "img/barniz.jpg",
+            "descripcion": "Protección extrema para pisos y muebles de alto tránsito"
+        },
+        {
+            "id": 8,
+            "nombre": "Rodillos",
+            "precio": 6400,
+            "fecha": "02/07/26",
+            "imagen": "img/rodillo.png",
+            "descripcion": "varios tipos de rodillos para cubrir desde esquinas hasta grandes muros"
+        }
+    ]
+}
